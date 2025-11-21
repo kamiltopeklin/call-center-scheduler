@@ -1,0 +1,108 @@
+.availability-management {
+  display: flex;
+  flex-direction: column;
+}
+
+.availability-grid-container {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.availability-grid {
+  min-width: 1000px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.grid-header,
+.grid-row {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+}
+
+.grid-header {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.day-header,
+.day-cell {
+  width: 120px;
+  padding: 0.75rem;
+  border-right: 1px solid #ddd;
+  font-weight: 500;
+}
+
+.hours-header,
+.hours-row {
+  display: flex;
+  flex: 1;
+}
+
+.hour-cell {
+  width: 30px;
+  padding: 0.5rem 0.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  border-right: 1px solid #eee;
+}
+
+.hour-slot {
+  width: 30px;
+  height: 40px;
+  border-right: 1px solid #eee;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.hour-slot.available {
+  background-color: #27ae60;
+}
+
+.hour-slot.unavailable {
+  background-color: #e74c3c;
+}
+
+.hour-slot:hover {
+  opacity: 0.8;
+}
+
+.actions-header,
+.actions-cell {
+  width: 150px;
+  padding: 0.75rem;
+  border-left: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.legend {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+}
+
+.legend-color.available {
+  background-color: #27ae60;
+}
+
+.legend-color.unavailable {
+  background-color: #e74c3c;
+}
+
+

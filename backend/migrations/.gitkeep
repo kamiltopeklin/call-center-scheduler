@@ -1,0 +1,4 @@
+# This directory will contain Doctrine migration files
+# Run: php bin/console make:migration
+# Then: php bin/console doctrine:migrations:migrate
+

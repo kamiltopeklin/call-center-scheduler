@@ -1,0 +1,197 @@
+.schedule-generator {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid #ddd;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.summary-item {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.summary-label {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+}
+
+.summary-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.summary-value.success-text {
+  color: #27ae60;
+}
+
+.summary-value.danger-text {
+  color: #e74c3c;
+}
+
+.summary-value.warning-text {
+  color: #f39c12;
+}
+
+/* Schedule Table Styles */
+.schedule-table-section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid #ddd;
+}
+
+.day-filter {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.day-filter-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.day-filter-btn:hover {
+  background: #f0f0f0;
+}
+
+.day-filter-btn.active {
+  background: #4A90E2;
+  color: white;
+  border-color: #4A90E2;
+}
+
+.schedule-table-container {
+  overflow-x: auto;
+}
+
+.day-schedule {
+  margin-bottom: 2rem;
+}
+
+.day-header {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #4A90E2;
+}
+
+.queue-section {
+  margin-bottom: 2rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.queue-header {
+  padding: 0.75rem 1rem;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  background: #4A90E2;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 0.875rem;
+}
+
+.schedule-table thead {
+  background: #f5f5f5;
+}
+
+.schedule-table th {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+  white-space: nowrap;
+}
+
+.schedule-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 0.875rem;
+  vertical-align: middle;
+}
+
+.schedule-row.even {
+  background: #f9f9f9;
+}
+
+.schedule-row.odd {
+  background: white;
+}
+
+.schedule-row:hover {
+  background: #f0f7ff;
+  cursor: pointer;
+}
+
+.agent-name {
+  font-weight: 500;
+  color: #2c3e50;
+  min-width: 150px;
+}
+
+.time-cell {
+  font-family: 'Courier New', monospace;
+  color: #333;
+  white-space: nowrap;
+  min-width: 100px;
+}
+
+.duration-cell {
+  font-family: 'Courier New', monospace;
+  color: #333;
+  font-weight: 500;
+  white-space: nowrap;
+  min-width: 100px;
+}
+
+.empty-row {
+  height: 0.75rem;
+  background: transparent;
+}
+
+.empty-row td {
+  border: none;
+  padding: 0;
+  height: 0.75rem;
+  background: transparent;
+}
+
+.info-message {
+  text-align: center;
+  padding: 2rem;
+  color: #6c757d;
+  font-style: italic;
+}
+
+
